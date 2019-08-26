@@ -2,5 +2,5 @@ Welcome to the Liminality wiki!
 
 
 # Index
-1. About Liminality
+1. [About Liminality](https://github.com/Nightshift-Games/Liminality/wiki/About-Liminality)
 2. About Nightshift Games
